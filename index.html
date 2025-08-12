@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>PlayStation - Store</title>
+</head>
+
+<body>
+    <!-- Container principal -->
+    <div class="container">
+
+        <!-- Barra de navegação -->
+        <div class="navbar">
+            <!-- Logo da PlayStation -->
+            <img class="logo" src="./assests/logo.png" alt="logo">
+
+            <!-- Menu de navegação -->
+            <nav>
+                <ul id="menu-list">
+                    <li><a href="#">Consoles</a></li>
+                    <li><a href="#">Acessórios</a></li>
+                    <li><a href="#">Controles</a></li>
+                    <li><a href="#">Outros</a></li>
+                </ul>
+            </nav>
+
+            <!-- Ícone do menu mobile -->
+            <img src="./assests/menu.png" alt="menu-icon" class="menu-icon" onclick="showMenu()">
+        </div>
+
+        <!-- Conteúdo principal -->
+        <div class="row">
+
+            <!-- Coluna 1 - Informações do produto -->
+            <div class="column-1">
+                <h2>PS5 Dualshock</h2>
+                <h3>Wireless Controller for PlayStation</h3>
+                <p>Controle Original</p>
+                <h4>R$ 222,50</h4>
+                <button>Comprar Agora
+                    <img src="./assests/arrow.png" alt="arrow">
+                </button>
+            </div>
+
+            <!-- Coluna 2 - Imagem do produto -->
+            <div class="column-2">
+                <img class="controller" src="./assests/controller.png" alt="controller">
+                <div class="color-box"></div>
+                <!-- Uma div vazia que serve pra fazer a caixa colorida atrás do controle -->
+                <button>
+                    <img src="./assests/add.png" alt="add-to-cart">
+                </button>
+            </div>
+        </div>
+
+        <!-- Links para redes sociais -->
+        <div class="social-links">
+            <img src="./assests/facebook.png" alt="facebook-icon">
+            <img src="./assests/instagram.png" alt="instagram-icon">
+            <img src="./assests/twitter.png" alt="twitter-icon">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

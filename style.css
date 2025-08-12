@@ -1,0 +1,284 @@
+/* Importa a fonte "Roboto" do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* Reset básico e estilos globais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+    list-style: none;
+    text-decoration: none;
+}
+
+/* Estilos do body da página */
+body {
+    background: linear-gradient(to right, rgba(0, 212, 255, 1), rgba(251, 82, 131, 1));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+/* Container principal */
+.container {
+    width: 80%;
+    height: 90%;
+    box-shadow: 0 0 1rem 0 rgba(0, 0, 0, 0.2);
+    border-radius: 28px;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    overflow: hidden;
+}
+
+/* Barra de navegação */
+.navbar {
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+
+/* Logo */
+.logo {
+    width: 50px;
+    margin: 30px 0;
+}
+
+/* Menu de navegação */
+nav {
+    width: 100%;
+    text-align: right;
+}
+
+/* Itens da lista */
+li {
+    display: inline-block;
+    margin-right: 30px;
+}
+
+/* Links */
+a {
+    cursor: pointer;
+    color: #000;
+    font-size: 14px;
+}
+
+/* Efeito hover nos links */
+a:hover {
+    color: #fb5283;
+}
+
+/* Estilo para o container que contém as duas colunas principais */
+.row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Estilo para a primeira coluna (a da esquerda, com texto) */
+.column-1 {
+    margin-left: 50px;
+    position: relative;
+}
+
+/* Estilo para o título principal do produto */
+.column-1 h2 {
+    font-size: 54px;
+}
+
+/* Estilo para o subtítulo */
+.column-1 h3 {
+    font-size: 30px;
+    color: #707070;
+    font-weight: 300;
+    margin: 20px 0;
+}
+
+/* Estilo para o parágrafo */
+.column-1 p {
+    font-size: 16px;
+    color: #b7b7b7;
+    font-weight: 400;
+}
+
+/* Estilo para o preço */
+.column-1 h4 {
+    font-size: 20px;
+    margin: 30px 0;
+}
+
+/* Estilo para o botão "Comprar Agora" */
+.column-1 button {
+    width: 140px;
+    border: none;
+    padding: 12px 10px;
+    outline: none;
+    color: #fff;
+    border-radius: 6px;
+    cursor: pointer;
+    z-index: 2; /* Garante que o botão fique na frente de outros elementos */
+    background: linear-gradient(to right, #fb5283, #ff3527);
+    transition: all 0.5s ease-in-out;
+}
+
+/* Estilo para a imagem da seta dentro do botão */
+.column-1 button img {
+    width: 30px;
+    display: none; /* Esconde a imagem por padrão */
+}
+
+/* Efeito quando o mouse passa por cima do botão */
+.column-1 button:hover {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 160px;
+}
+
+/* Mostra a imagem dentro do botão quando o mouse está sobre o botão */
+.column-1 button:hover img {
+    display: block; /* Faz a imagem aparecer */
+}
+
+/* Elemento decorativo antes da coluna */
+.column-1::before {
+    content: '';
+    width: 10px;
+    height: 57%;
+    background: linear-gradient(#ff469f, #ff6062);
+    position: absolute;
+    left: -40px;
+    top: 8px;
+}
+
+/* Estilo para a segunda coluna (a da direita, com a imagem) */
+.column-2 {
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+/* Estilo para a imagem do controle */
+.controller {
+    width: 80%;
+    z-index: 2;
+    animation: moveController 2s infinite alternate ease-in-out; /* Aplica a animação de movimento */
+}
+
+/* Estilo para a caixa de cor de fundo */
+.color-box {
+    position: absolute;
+    right: 0;
+    top: 0;
+    background: linear-gradient(to right, #ff54a2, #ff575a);
+    height: 100%;
+    width: 80%;
+    border-radius: 20px 0 0 20px;
+    z-index: 1;
+    transform: translateX(150px);
+    
+}
+
+/* Estilo para o botão de "adicionar ao carrinho" */
+.column-2 button {
+    border: none;
+    padding: 12px 10px;
+    outline: none;
+    color: #fff;
+    border-radius: 6px;
+    background: transparent;
+    z-index: 2; /* Fica na frente da color-box */
+}
+
+/* Estilo para a imagem dentro do botão */
+.column-2 button img {
+    width: 100%;
+    height: 100%;
+    max-width: 55px;
+    cursor: pointer;
+}
+
+/* Estilo para o contêiner dos links de redes sociais */
+.social-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+/* Estilo para cada imagem de rede social */
+.social-links img {
+    height: 20px;
+    margin: 20px;
+    cursor: pointer;
+}
+
+/* Estilo para o ícone de menu hambúrguer (para telas pequenas) */
+.menu-icon {
+    width: 25px;
+    margin-right: 15px;
+    display: none; /* Escondido por padrão em telas grandes */
+}
+
+/* Media query para telas menores */
+@media (max-width: 760px) {
+
+     /* Ajustes no container */
+    .container {
+        width: 100vw;
+        height: 100vh;
+        border-radius: 0;
+        overflow: auto; /* Adiciona scroll se necessário */
+    }
+
+    /* Inverte ordem das colunas */
+    .row {
+        display: flex;
+        flex-direction: column-reverse;
+    }
+
+    /* Ajuste para a .column-2 em telas pequenas */
+    .column-2 {
+        margin-bottom: 30px;
+    }
+
+    /* Ajusta a posição da caixa colorida em telas pequenas */
+    .color-box {
+        transform: translateX(70px);
+    }
+
+    /* Menu para mobile */
+    #menu-list {
+        position: relative;
+        top: 60px;
+        left: 60px;
+        overflow: hidden; /* Esconde o que transbordar */
+        cursor: pointer;
+        transition: all 0.8s ease-in-out; /* Animação suave para o menu */
+    }
+
+    /* Mostra o ícone de menu em telas pequenas */
+    .menu-icon {
+        display: block; /* Faz o ícone aparecer */
+        cursor: pointer;
+    }
+
+    /* Faz os itens do menu ficarem um embaixo do outro */
+    nav li {
+        display: block; /* Transforma os itens em blocos */
+        margin-top: 5px;
+    }
+}
+
+/* Animação do controle */
+@keyframes moveController {
+      /* Estado inicial da animação */
+    from {
+        transform: translate(-5%, -5%) rotate(-5deg); /* Move o controle um pouco para a esquerda e para cima, e o rotaciona */ 
+    }
+
+     /* O estado "to" não é definido, então a animação vai e volta entre "from" e o estado original,
+       graças à propriedade "alternate" na declaração da animação */
+}
